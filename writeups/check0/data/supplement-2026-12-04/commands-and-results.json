@@ -1,0 +1,69 @@
+{
+  "environment": {
+    "command": [
+      "sh",
+      "-c",
+      "date -Is; lsb_release -ds; g++ --version | head -n 1; cmake --version | head -n 1; git remote -v; git log -1 --oneline"
+    ],
+    "started_utc": "2026-12-04T03:34:42.165590+00:00",
+    "returncode": 0,
+    "stdout": "2026-12-04T11:34:42+08:00\nUbuntu 24.04.4 LTS\ng++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0\ncmake version 3.28.3\norigin\tgit@github.com:printf-wt/C-NET_class-design.git (fetch)\norigin\tgit@github.com:printf-wt/C-NET_class-design.git (push)\nupstream\thttps://github.com/CS144/imp.git (fetch)\nupstream\thttps://github.com/CS144/imp.git (push)\n70ebfda 扩展源码新手教程至 Checkpoint 0–7，并更名统一学习入口\n",
+    "stderr": ""
+  },
+  "configure": {
+    "command": [
+      "cmake",
+      "-S",
+      ".",
+      "-B",
+      "build/wsl",
+      "-DSANITIZED_APPS=True"
+    ],
+    "started_utc": "2026-12-04T03:34:42.314498+00:00",
+    "returncode": 0,
+    "stdout": "-- Building in 'Debug' mode.\n-- Configuring done (77.7s)\n-- Generating done (12.7s)\n-- Build files have been written to: /mnt/d/计算机网络/课程设计/cs144-network-lab/build/wsl\n",
+    "stderr": ""
+  },
+  "build-apps": {
+    "command": [
+      "cmake",
+      "--build",
+      "build/wsl",
+      "--parallel",
+      "4",
+      "--target",
+      "webget",
+      "tcp_eth_udp_sanitized",
+      "fun_router_sanitized"
+    ],
+    "started_utc": "2026-12-04T03:36:19.682969+00:00",
+    "returncode": 0,
+    "stdout": "[  7%] Built target stream_copy\n[ 38%] Built target imp_debug\n[ 92%] Built target util_debug\n[100%] Built target webget\n[  9%] Built target stream_sanitized\n[ 36%] Built target imp_sanitized\n[ 90%] Built target util_sanitized\n[100%] Built target tcp_eth_udp_sanitized\n[  9%] Built target stream_sanitized\n[ 36%] Built target imp_sanitized\n[ 90%] Built target util_sanitized\n[100%] Built target fun_router_sanitized\n",
+    "stderr": ""
+  },
+  "manual-http": {
+    "command": [
+      "nc",
+      "-N",
+      "-w",
+      "15",
+      "cs144.keithw.org",
+      "80"
+    ],
+    "started_utc": "2026-12-04T03:36:24.840276+00:00",
+    "returncode": 0,
+    "stdout": "HTTP/1.1 200 OK\r\nDate: Fri, 04 Dec 2026 03:36:27 GMT\r\nServer: Apache/2.4.66 (Ubuntu)\r\nLast-Modified: Thu, 13 Dec 2018 15:45:29 GMT\r\nETag: \"e-57ce9343a1840\"\r\nAccept-Ranges: bytes\r\nContent-Length: 14\r\nConnection: close\r\nContent-Type: text/plain\r\n\r\nHello, CS144!\n",
+    "stderr": ""
+  },
+  "webget": {
+    "command": [
+      "build/wsl/apps/webget",
+      "cs144.keithw.org",
+      "/hello"
+    ],
+    "started_utc": "2026-12-04T03:36:25.193801+00:00",
+    "returncode": 0,
+    "stdout": "HTTP/1.1 200 OK\r\nDate: Fri, 04 Dec 2026 03:36:27 GMT\r\nServer: Apache/2.4.66 (Ubuntu)\r\nLast-Modified: Thu, 13 Dec 2018 15:45:29 GMT\r\nETag: \"e-57ce9343a1840\"\r\nAccept-Ranges: bytes\r\nContent-Length: 14\r\nConnection: close\r\nContent-Type: text/plain\r\n\r\nHello, CS144!\n",
+    "stderr": ""
+  }
+}

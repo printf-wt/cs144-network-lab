@@ -1,0 +1,9 @@
+2026-12-04T11:34:42+08:00
+Ubuntu 24.04.4 LTS
+g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+cmake version 3.28.3
+origin	git@github.com:printf-wt/C-NET_class-design.git (fetch)
+origin	git@github.com:printf-wt/C-NET_class-design.git (push)
+upstream	https://github.com/CS144/imp.git (fetch)
+upstream	https://github.com/CS144/imp.git (push)
+70ebfda 扩展源码新手教程至 Checkpoint 0–7，并更名统一学习入口

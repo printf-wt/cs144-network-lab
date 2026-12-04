@@ -1,0 +1,24 @@
+<!doctype html><meta charset="utf-8"><title>本机全栈：双向各 1 MiB 文件校验</title><style>
+body{margin:24px 34px;background:#f2f5f8;color:#182a3b;font-family:"Microsoft YaHei",sans-serif}
+h1{font-size:25px;margin:7px 0}h2{font-size:17px;margin:0 0 6px}.meta,.source{font-size:12px;color:#526273;margin:6px 0}
+.notice{padding:9px 12px;background:#fff3ce;border-left:4px solid #b77916;font-size:13px;margin:12px 0}
+.panels{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+section{background:white;border:1px solid #d4dfe8;border-radius:7px;padding:15px;min-width:0}
+pre{font:17px/1.45 Consolas,"Cascadia Mono",monospace;white-space:pre-wrap;overflow-wrap:anywhere;margin:10px 0 0}
+footer{font-size:12px;color:#526273;margin-top:14px}
+</style><h1>本机全栈：双向各 1 MiB 文件校验</h1><div class="meta">真实实验记录回看 · 2026-12-04 · Ubuntu / WSL · 单台电脑本机复现</div>
+<div class="notice">本页由实际命令输出和保存记录生成，是浏览器中的日志展示页；不是交互终端或三机现场截图。</div><p class="meta">接收文件的大小、SHA-256 与磁盘实际内容均已核对；两个方向发送的是不同测试文件，哈希分别与各自原文一致。</p><div class="panels"><section><h2>C1 / 接收端</h2><p class="source">来源：check7/data/.../C1-receipts.json</p><pre>[
+  {
+    &quot;name&quot;: &quot;S1.sent.bin&quot;,
+    &quot;size&quot;: 1048576,
+    &quot;sha256&quot;: &quot;ee8c54bb30ccb8ce17123c90384be3dea6f4036fc231b05e7fb9f3bb60a27c99&quot;,
+    &quot;saved_as&quot;: &quot;b8c30c4c1796468386aa529c92bcfa96-S1.sent.bin&quot;
+  }
+]</pre></section><section><h2>S1 / 接收端</h2><p class="source">来源：check7/data/.../S1-receipts.json</p><pre>[
+  {
+    &quot;name&quot;: &quot;C1.sent.bin&quot;,
+    &quot;size&quot;: 1048576,
+    &quot;sha256&quot;: &quot;333d5a5352c75606e99197c643c3b42200f60922f0f1feba6cfda3500e71959f&quot;,
+    &quot;saved_as&quot;: &quot;486043c9f17046a4baaf02d2e869fe4c-C1.sent.bin&quot;
+  }
+]</pre></section></div><footer>完整原始输出、命令和哈希随截图说明保存；不把本机复现记为新增三机实测。</footer>

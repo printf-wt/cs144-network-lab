@@ -1,0 +1,25 @@
+<!doctype html><meta charset="utf-8"><title>聊天与文件协议测试：8 / 8 通过</title><style>
+body{margin:24px 34px;background:#f2f5f8;color:#182a3b;font-family:"Microsoft YaHei",sans-serif}
+h1{font-size:25px;margin:7px 0}h2{font-size:17px;margin:0 0 6px}.meta,.source{font-size:12px;color:#526273;margin:6px 0}
+.notice{padding:9px 12px;background:#fff3ce;border-left:4px solid #b77916;font-size:13px;margin:12px 0}
+.panels{display:grid;grid-template-columns:repeat(1,minmax(0,1fr));gap:16px}
+section{background:white;border:1px solid #d4dfe8;border-radius:7px;padding:15px;min-width:0}
+pre{font:17px/1.45 Consolas,"Cascadia Mono",monospace;white-space:pre-wrap;overflow-wrap:anywhere;margin:10px 0 0}
+footer{font-size:12px;color:#526273;margin-top:14px}
+</style><h1>聊天与文件协议测试：8 / 8 通过</h1><div class="meta">真实实验记录回看 · 2026-12-04 · Ubuntu / WSL · 单台电脑本机复现</div>
+<div class="notice">本页由实际命令输出和保存记录生成，是浏览器中的日志展示页；不是交互终端或三机现场截图。</div><div class="panels"><section><h2>实际测试输出</h2><p class="source">来源：check7/data/.../chat-protocol.stderr.log</p><pre>Recorded command: /usr/bin/python3 tools/check7/test_chat.py
+
+test_binary_roundtrip (__main__.ProtocolTests.test_binary_roundtrip) ... ok
+test_corruption_not_published (__main__.ProtocolTests.test_corruption_not_published) ... ok
+test_declared_size_enforced (__main__.ProtocolTests.test_declared_size_enforced) ... ok
+test_empty_file (__main__.ProtocolTests.test_empty_file) ... ok
+test_existing_destination_not_overwritten (__main__.ProtocolTests.test_existing_destination_not_overwritten) ... ok
+test_path_traversal_rejected (__main__.ProtocolTests.test_path_traversal_rejected) ... ok
+test_size_limit_rejected (__main__.ProtocolTests.test_size_limit_rejected) ... ok
+test_unicode_chat (__main__.ProtocolTests.test_unicode_chat) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.011s
+
+OK
+</pre></section></div><footer>完整原始输出、命令和哈希随截图说明保存；不把本机复现记为新增三机实测。</footer>

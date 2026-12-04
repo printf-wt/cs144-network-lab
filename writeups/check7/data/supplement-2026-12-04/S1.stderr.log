@@ -1,0 +1,11 @@
+DEBUG: Network interface has Ethernet address ae:60:1c:3e:3e:72 and IP address 50.9.8.7
+DEBUG: imp listening for incoming connection...
+DEBUG: Initiating physical tunnel to 127.0.0.1:47129.
+DEBUG: imp new connection from 80.6.5.4:17347.
+DEBUG: Outbound stream to 80.6.5.4:17347 finished.
+DEBUG: imp outbound stream to 80.6.5.4:17347 finished (63000 seqnos still in flight).
+DEBUG: imp outbound stream to 80.6.5.4:17347 has been fully acknowledged.
+DEBUG: imp inbound stream from 80.6.5.4:17347 finished cleanly.
+DEBUG: Inbound stream from 80.6.5.4:17347 finished.
+DEBUG: imp waiting for clean shutdown... DEBUG: imp TCP connection finished cleanly.
+done.

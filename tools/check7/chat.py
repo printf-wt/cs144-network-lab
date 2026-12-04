@@ -167,7 +167,9 @@ def main():
         thread.join(timeout=120)
         if thread.is_alive():
             raise TimeoutError("peer did not finish within 120 seconds")
-        returncode = process.wait(timeout=15)
+        # EOF can precede TCP's closing/linger interval. Allow the transport to
+        # finish its bounded shutdown before publishing the final receipts.
+        returncode = process.wait(timeout=90)
         if errors or returncode:
             raise RuntimeError(f"transport={returncode}, protocol={errors}")
         (args.downloads / "receipts.json").write_text(

@@ -1,0 +1,82 @@
+{
+  "date": "2026-12-04",
+  "scope": "local WSL rerun; no new three-host experiment",
+  "images": [
+    {
+      "path": "writeups/check0/screenshots/04-browser-hello-20261204.jpg",
+      "kind": "live_browser",
+      "file_mtime_utc": "2026-12-04T08:27:54.353991+00:00",
+      "sha256": "c64a01661eb0887ec3c07d613b905454fd1838f80f8ce23b4e81d4190297a87b"
+    },
+    {
+      "path": "writeups/check0/screenshots/05-environment-20261204.jpg",
+      "kind": "authentic_log_view",
+      "file_mtime_utc": "2026-12-04T08:25:31.068970+00:00",
+      "sha256": "90dbdbdb19cbb1555c28553d7e8c2c8b4aaaa0ceab8b0e6b091decdb9161368e"
+    },
+    {
+      "path": "writeups/check0/screenshots/06-configure-build-20261204.jpg",
+      "kind": "authentic_log_view",
+      "file_mtime_utc": "2026-12-04T08:25:31.437574+00:00",
+      "sha256": "c3204c7973683a004d9efb485a4d1c64f208694f55a1aaeed8f620c4fc9f6a6d"
+    },
+    {
+      "path": "writeups/check0/screenshots/07-manual-http-20261204.jpg",
+      "kind": "authentic_log_view",
+      "file_mtime_utc": "2026-12-04T08:28:58.395785+00:00",
+      "sha256": "72bea007dead251ef573425ddca1c52f2fedd39baf2a0dd5d6b3b26392ef7104"
+    },
+    {
+      "path": "writeups/check0/screenshots/08-webget-20261204.jpg",
+      "kind": "authentic_log_view",
+      "file_mtime_utc": "2026-12-04T08:28:58.940677+00:00",
+      "sha256": "4bea7a0277ab0eaf23f778fc74e8c06401d3e491b43f8c9f15524cf97b68b514"
+    },
+    {
+      "path": "writeups/check0/screenshots/09-netcat-exchange-20261204.jpg",
+      "kind": "authentic_log_view",
+      "file_mtime_utc": "2026-12-04T08:27:15.546674+00:00",
+      "sha256": "1e7b7445f054c183510559c1bc283c565a739781ea92839c2b6160c4d581c5df"
+    },
+    {
+      "path": "writeups/check7/screenshots/03-ctest-all-20261204.jpg",
+      "kind": "authentic_log_view",
+      "file_mtime_utc": "2026-12-04T08:27:16.054364+00:00",
+      "sha256": "3c15968aea3ff6b3053c6072b9f76c6633023af178340dca93801226ffc7d1cf"
+    },
+    {
+      "path": "writeups/check7/screenshots/04-chat-protocol-20261204.jpg",
+      "kind": "authentic_log_view",
+      "file_mtime_utc": "2026-12-04T08:27:30.035004+00:00",
+      "sha256": "d867cbb8c795977d1af8596364d9a937d0d2558a321146e0441b1e26d493e826"
+    },
+    {
+      "path": "writeups/check7/screenshots/05-connected-local-20261204.jpg",
+      "kind": "authentic_log_view",
+      "file_mtime_utc": "2026-12-04T08:27:30.528530+00:00",
+      "sha256": "3b0ef27f05fa61999e82c0a13e368191fd79708f67822c00573cf6f364e3c287"
+    },
+    {
+      "path": "writeups/check7/screenshots/06-chat-local-20261204.jpg",
+      "kind": "authentic_log_view",
+      "file_mtime_utc": "2026-12-04T08:27:31.057743+00:00",
+      "sha256": "ee14704333d783a6eb3312076609bff4fba42ac463bad3a376ee14bff28af208"
+    },
+    {
+      "path": "writeups/check7/screenshots/07-files-local-20261204.jpg",
+      "kind": "authentic_log_view",
+      "file_mtime_utc": "2026-12-04T08:27:31.579383+00:00",
+      "sha256": "0eda688a5944da43cb78054ca3fea6f2604014974fcfd6c072d4fbb77d9cc1d2"
+    },
+    {
+      "path": "writeups/check7/screenshots/08-exit-local-20261204.jpg",
+      "kind": "authentic_log_view",
+      "file_mtime_utc": "2026-12-04T08:27:32.065260+00:00",
+      "sha256": "2464446a0f779bf0bc866f2bc37cec8fe3b7d556c8e9a893875ed8361a934292"
+    }
+  ],
+  "local_fullstack_status": "passed",
+  "local_fullstack_elapsed_s": 32.023007192,
+  "original_evidence_entries_preserved": 59,
+  "all_evidence_manifest_entries": 81
+}

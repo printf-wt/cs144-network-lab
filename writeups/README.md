@@ -2,6 +2,8 @@
 
 第一次阅读从[环境配置与实验入门](guides/beginner-guide.md)开始；想理解实现，阅读[Point 0-7 源码讲解](guides/check0-7-source-code-guide.md)，也可按下表单独查阅各实验。
 
+课程设计报告补图见 [2026-12-04 截图索引](screenshot-supplement-2026-12-04.md)，区分网页现场、运行记录展示和仍待补拍的三机现场。
+
 | 实验 | 主要内容 | 实验报告 | 源码讲解与操作说明 |
 |---|---|---|---|
 | Point 0 | HTTP 获取与字节流 | [报告](check0/report.md) | [Point 0-7 源码讲解](guides/check0-7-source-code-guide.md) |

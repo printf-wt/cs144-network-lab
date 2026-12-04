@@ -1,0 +1,11 @@
+HTTP/1.1 200 OK
+Date: Fri, 04 Dec 2026 03:36:27 GMT
+Server: Apache/2.4.66 (Ubuntu)
+Last-Modified: Thu, 13 Dec 2018 15:45:29 GMT
+ETag: "e-57ce9343a1840"
+Accept-Ranges: bytes
+Content-Length: 14
+Connection: close
+Content-Type: text/plain
+
+Hello, CS144!

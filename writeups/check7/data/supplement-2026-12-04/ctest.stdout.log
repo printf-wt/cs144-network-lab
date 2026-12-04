@@ -1,0 +1,86 @@
+Internal ctest changing into directory: /mnt/d/计算机网络/课程设计/cs144-network-lab/build/wsl
+Test project /mnt/d/计算机网络/课程设计/cs144-network-lab/build/wsl
+      Start  1: compile with bug-checkers
+      Start 38: compile with optimization
+ 1/40 Test #38: compile with optimization ........   Passed    3.78 sec
+      Start 39: byte_stream_speed_test
+      Start 40: reassembler_speed_test
+ 2/40 Test #39: byte_stream_speed_test ...........   Passed    0.26 sec
+ 3/40 Test #40: reassembler_speed_test ...........   Passed    0.31 sec
+ 4/40 Test  #1: compile with bug-checkers ........   Passed   10.69 sec
+      Start  2: t_webget
+      Start 25: recv_reorder_more
+      Start 29: send_transmit
+      Start 22: recv_transmit
+ 5/40 Test #22: recv_transmit ....................   Passed    0.54 sec
+      Start 15: reassembler_win
+ 6/40 Test #29: send_transmit ....................   Passed    0.71 sec
+      Start 19: wrapping_integers_roundtrip
+ 7/40 Test #15: reassembler_win ..................   Passed    0.35 sec
+      Start 20: wrapping_integers_extra
+ 8/40 Test #19: wrapping_integers_roundtrip ......   Passed    0.34 sec
+      Start  8: byte_stream_stress_test
+ 9/40 Test #25: recv_reorder_more ................   Passed    1.09 sec
+      Start 30: send_window
+10/40 Test  #2: t_webget .........................   Passed    1.16 sec
+      Start 34: send_extra
+11/40 Test #20: wrapping_integers_extra ..........   Passed    0.27 sec
+      Start 35: net_interface
+12/40 Test #30: send_window ......................   Passed    0.18 sec
+      Start  7: byte_stream_many_writes
+13/40 Test  #8: byte_stream_stress_test ..........   Passed    0.22 sec
+      Start 36: router
+14/40 Test #34: send_extra .......................   Passed    0.15 sec
+      Start 12: reassembler_dup
+15/40 Test #35: net_interface ....................   Passed    0.14 sec
+      Start 27: recv_special
+16/40 Test #36: router ...........................   Passed    0.09 sec
+      Start 28: send_connect
+17/40 Test  #7: byte_stream_many_writes ..........   Passed    0.12 sec
+      Start 26: recv_close
+18/40 Test #12: reassembler_dup ..................   Passed    0.11 sec
+      Start 21: recv_connect
+19/40 Test #27: recv_special .....................   Passed    0.10 sec
+      Start 32: send_close
+20/40 Test #28: send_connect .....................   Passed    0.06 sec
+      Start 33: send_retx
+21/40 Test #26: recv_close .......................   Passed    0.06 sec
+      Start  5: byte_stream_one_write
+22/40 Test #21: recv_connect .....................   Passed    0.06 sec
+      Start 31: send_ack
+23/40 Test #32: send_close .......................   Passed    0.06 sec
+      Start 14: reassembler_overlapping
+24/40 Test  #5: byte_stream_one_write ............   Passed    0.05 sec
+      Start 24: recv_reorder
+25/40 Test #33: send_retx ........................   Passed    0.07 sec
+      Start  6: byte_stream_two_writes
+26/40 Test #31: send_ack .........................   Passed    0.06 sec
+      Start 10: reassembler_cap
+27/40 Test #14: reassembler_overlapping ..........   Passed    0.06 sec
+      Start 11: reassembler_seq
+28/40 Test  #6: byte_stream_two_writes ...........   Passed    0.05 sec
+      Start  3: byte_stream_basics
+29/40 Test #24: recv_reorder .....................   Passed    0.07 sec
+      Start 23: recv_window
+30/40 Test #10: reassembler_cap ..................   Passed    0.06 sec
+      Start 13: reassembler_holes
+31/40 Test #11: reassembler_seq ..................   Passed    0.06 sec
+      Start  9: reassembler_single
+32/40 Test  #3: byte_stream_basics ...............   Passed    0.05 sec
+      Start  4: byte_stream_capacity
+33/40 Test #23: recv_window ......................   Passed    0.05 sec
+      Start 16: wrapping_integers_cmp
+34/40 Test #13: reassembler_holes ................   Passed    0.06 sec
+      Start 18: wrapping_integers_unwrap
+35/40 Test  #9: reassembler_single ...............   Passed    0.05 sec
+      Start 37: no_skip
+36/40 Test  #4: byte_stream_capacity .............   Passed    0.05 sec
+      Start 17: wrapping_integers_wrap
+37/40 Test #16: wrapping_integers_cmp ............   Passed    0.04 sec
+38/40 Test #18: wrapping_integers_unwrap .........   Passed    0.04 sec
+39/40 Test #37: no_skip ..........................   Passed    0.03 sec
+40/40 Test #17: wrapping_integers_wrap ...........   Passed    0.02 sec
+
+100% tests passed, 0 tests failed out of 40
+
+Total Test time (real) =  12.52 sec

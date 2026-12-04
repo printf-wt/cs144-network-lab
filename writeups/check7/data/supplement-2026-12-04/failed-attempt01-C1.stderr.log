@@ -1,0 +1,19 @@
+DEBUG: Network interface has Ethernet address 62:97:81:7d:4a:01 and IP address 80.6.5.4
+DEBUG: Initiating physical tunnel to 127.0.0.1:41929.
+DEBUG: Connecting from 80.6.5.4:28874...
+DEBUG: imp connecting to 50.9.8.7:80...
+DEBUG: imp successfully connected to 50.9.8.7:80.
+DEBUG: imp inbound stream from 50.9.8.7:80 finished cleanly.
+DEBUG: Inbound stream from 50.9.8.7:80 finished.
+Traceback (most recent call last):
+  File "/mnt/d/计算机网络/课程设计/cs144-network-lab/tools/check7/chat.py", line 190, in <module>
+    main()
+  File "/mnt/d/计算机网络/课程设计/cs144-network-lab/tools/check7/chat.py", line 170, in main
+    returncode = process.wait(timeout=15)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/subprocess.py", line 1264, in wait
+    return self._wait(timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/subprocess.py", line 2045, in _wait
+    raise TimeoutExpired(self.args, timeout)
+subprocess.TimeoutExpired: Command '['/mnt/d/计算机网络/课程设计/cs144-network-lab/build/wsl/apps/tcp_eth_udp_sanitized', 'client', '48583', '127.0.0.1:41929', '80.0.0.1', '80.6.5.4', '50.9.8.7:80']' timed out after 15 seconds

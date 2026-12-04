@@ -1,0 +1,20 @@
+{
+  "scope": "one WSL host, two real netcat processes over loopback TCP",
+  "server_command": [
+    "nc",
+    "-l",
+    "-v",
+    "127.0.0.1",
+    "43581"
+  ],
+  "client_command": [
+    "nc",
+    "-v",
+    "127.0.0.1",
+    "43581"
+  ],
+  "server_received": "client -> server: CS144 supplementary test\n",
+  "client_received": "server -> client: message received\n",
+  "status": "passed",
+  "recorded_utc": "2026-12-04T03:36:26.164268+00:00"
+}
