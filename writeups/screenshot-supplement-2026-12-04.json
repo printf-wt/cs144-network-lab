@@ -78,5 +78,11 @@
   "local_fullstack_status": "passed",
   "local_fullstack_elapsed_s": 32.023007192,
   "original_evidence_entries_preserved": 59,
-  "all_evidence_manifest_entries": 81
+  "all_evidence_manifest_entries": 81,
+  "report_presentation": {
+    "user_confirmed_date": "2026-12-04",
+    "format": "Original execution logs with clearly labeled result-view images",
+    "user_requests_native_terminal_recapture": false,
+    "three_host_records": "Use preserved 2026-11-25 records with their actual provenance; do not infer missing peer chat transcripts or receipts"
+  }
 }
